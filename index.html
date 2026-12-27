@@ -3,22 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>JLC Cars</title>
-<meta name="description" content="JLC Cars: website coming soon.">
+<title>JLC Cars | Executive Airport Transfers</title>
+<meta name="description" content="JLC Cars: executive airport transfers. Full website coming soon.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://jlc-cars.co.uk/">
+<meta name="theme-color" content="#06070b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JLC Cars">
+<meta property="og:title" content="JLC Cars | Executive Airport Transfers">
+<meta property="og:description" content="Executive airport transfers. Full website coming soon.">
+<meta property="og:url" content="https://jlc-cars.co.uk/">
+<meta property="og:image" content="https://jlc-cars.co.uk/images/logo.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="533">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  html,body{height:100%;margin:0}
-  body{display:flex;align-items:center;justify-content:center;background:#111418;color:#e8eaed;
-       font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center;padding:0 1.5rem}
-  h1{font-size:clamp(2.2rem,8vw,4.5rem);letter-spacing:.06em;margin:0 0 .4em;font-weight:700}
-  p{font-size:clamp(1rem,3vw,1.35rem);margin:0;color:#9aa3ad}
+  :root{--bg:#06070b;--silver:#d9dce1;--dim:#8d939c;--line:#3a3e45}
+  *{box-sizing:border-box}
+  html,body{min-height:100%;margin:0}
+  body{background:var(--bg);color:var(--silver);
+       font-family:Georgia,"Times New Roman",Times,serif;text-align:center;
+       display:flex;flex-direction:column;min-height:100vh}
+  main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem 0}
+  .logo{position:relative;width:min(100%,1200px);line-height:0}
+  .logo img{width:100%;height:auto;display:block}
+  /* fade the picture's edges into the page background */
+  .logo::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      linear-gradient(to bottom,var(--bg) 0,rgba(6,7,11,0) 9%,rgba(6,7,11,0) 91%,var(--bg) 100%),
+      linear-gradient(to right,var(--bg) 0,rgba(6,7,11,0) 7%,rgba(6,7,11,0) 93%,var(--bg) 100%)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .rule{width:min(60%,22rem);height:1px;border:0;margin:1.75rem auto;
+        background:linear-gradient(to right,transparent,var(--line),transparent)}
+  .soon{font-size:clamp(.8rem,2.4vw,1.05rem);letter-spacing:.32em;text-transform:uppercase;color:var(--dim);margin:0;padding:0 1rem}
+  footer{padding:1.25rem;font-size:.8rem;letter-spacing:.08em;color:#5d626a;
+         font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 </style>
 </head>
 <body>
 <main>
-<h1>JLC Cars</h1>
-<p>Website coming soon.</p>
+<h1 class="sr">JLC Cars: Executive Airport Transfers</h1>
+<div class="logo"><img src="/images/logo.jpg" width="1600" height="533"
+     alt="JLC Cars logo: a saloon car outline above the words JLC Cars, Executive Airport Transfers"></div>
+<hr class="rule">
+<p class="soon">Full website coming soon</p>
 </main>
+<footer>&copy; 2026 JLC Cars</footer>
 </body>
 </html>
